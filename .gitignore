@@ -1,0 +1,7 @@
+node_modules/
+dist/
+coverage/
+work/
+.agent-bootstrap/
+docs/agent-bootstrap/
+.DS_Store

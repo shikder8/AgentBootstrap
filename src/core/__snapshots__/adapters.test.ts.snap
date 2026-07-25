@@ -1,0 +1,55 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`adapterFiles > snapshot: claude-code CLAUDE.md content 1`] = `
+"# My App — Agent Instructions
+
+This project uses AgentBootstrap in **guided** mode.
+
+- Read .agent-bootstrap/private/discovery.md before proposing implementation work.
+- Treat .agent-bootstrap/ as private local project memory; do not commit or upload it unless the user explicitly exports approved artifacts.
+- Do not execute repository code during assessment.
+- Do not read secrets, credentials, or environment files.
+- Respect the current workflow phase: **discovery**.
+- Record material decisions and assumptions before advancing phases.
+
+## Claude Code workflow
+
+Use agentbootstrap status before work and request explicit approval at phase gates.
+"
+`;
+
+exports[`adapterFiles > snapshot: codex AGENTS.md content 1`] = `
+"# My App — Agent Instructions
+
+This project uses AgentBootstrap in **guided** mode.
+
+- Read .agent-bootstrap/private/discovery.md before proposing implementation work.
+- Treat .agent-bootstrap/ as private local project memory; do not commit or upload it unless the user explicitly exports approved artifacts.
+- Do not execute repository code during assessment.
+- Do not read secrets, credentials, or environment files.
+- Respect the current workflow phase: **discovery**.
+- Record material decisions and assumptions before advancing phases.
+
+## Codex workflow
+
+Use agentbootstrap status before work and request explicit approval at phase gates.
+"
+`;
+
+exports[`adapterFiles > snapshot: generic AGENTS.md content 1`] = `
+"# My App — Agent Instructions
+
+This project uses AgentBootstrap in **guided** mode.
+
+- Read .agent-bootstrap/private/discovery.md before proposing implementation work.
+- Treat .agent-bootstrap/ as private local project memory; do not commit or upload it unless the user explicitly exports approved artifacts.
+- Do not execute repository code during assessment.
+- Do not read secrets, credentials, or environment files.
+- Respect the current workflow phase: **discovery**.
+- Record material decisions and assumptions before advancing phases.
+
+## Portable workflow
+
+Use the generated documents as the project source of truth.
+"
+`;

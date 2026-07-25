@@ -2,10 +2,10 @@
 
 ## Project snapshot
 
-- **Project:** AgentBootstrap (working name; formal availability check pending before public release)
-- **Status:** Phase 8 — Automated testing
+- **Project:** AgentBootstrap
+- **Status:** v1.0 complete — released as v0.1.0 on GitHub
 - **Product:** An open-source, local-first project-initialisation system for AI coding agents.
-- **Licence target:** Apache-2.0
+- **Licence:** Apache-2.0
 - **Primary platforms (v1):** macOS and Windows
 
 ## Approved product direction
@@ -74,21 +74,36 @@ It differentiates itself from general spec-driven-development frameworks through
 - Documented the current command workflow and safety guarantees.
 - Verified error paths and normal status behaviour against temporary projects.
 
+### 2026-07-26 — Testing complete (Phase 8)
+
+- Wrote 77 tests across 5 test files covering all modules: schemas, discovery, adapters, repository assessment, and project store.
+- Unit tests: Zod schema validation, enum guards, cross-field rules, path traversal guard, confidence range.
+- Integration tests: full init/load/save lifecycle against real temp directories; error paths for double-init and uninitialised project.
+- Snapshot tests: locked adapter output format for Codex, Claude Code, and generic packs.
+- Added `vitest.config.ts` scoping tests to `src/**/*.test.ts`.
+- All tests pass; zero type errors; zero lint errors.
+
+### 2026-07-26 — Production complete and v0.1.0 released (Phase 9)
+
+- Added full Apache-2.0 `LICENSE` file.
+- Wrote `CONTRIBUTING.md` with setup instructions, quality-check workflow, coding conventions, and PR guidelines.
+- Wrote `CHANGELOG.md` in Keep a Changelog format documenting all v0.1.0 additions and design decisions.
+- Updated `package.json`: removed `private: true`; added `files`, `keywords`, `repository`, `homepage`, and `bugs` fields for npm publish readiness.
+- Rewrote `README.md` with feature summary, installation, quick-start for greenfield and adopted repos, non-interactive usage, full command reference, project layout diagram, and privacy/security callouts.
+- Added `.github/workflows/ci.yml` running format check, lint, type check, test, and build on macOS and Windows with Node.js 22.
+- Updated all URLs to the live repository: https://github.com/shikder8/AgentBootstrap
+- Tagged and published **v0.1.0 — Initial Release** on GitHub.
+
 ## Chronological execution plan
 
 1. **Phase 2 — Project tracking:** Maintain this file and `ai_database.md`. (Completed)
 2. **Phase 3 — Environment setup:** Establish the TypeScript/Node workspace, quality tooling, and platform support baseline. (Completed)
 3. **Phase 4 — Data model:** Define and validate local manifest/state/artifact schemas. (Completed)
 4. **Phase 5 — Core backend/CLI:** Implement workflow engine, discovery, approval gates, persistence, and safe repository assessment. (Completed)
-5. **Phase 6 — Adapters:** Implement Codex, Claude Code, and generic output generators. (In progress)
-6. **Phase 6 — Adapters:** Implement Codex, Claude Code, and generic output generators. (Completed)
-7. **Phase 7 — Optimisation:** Improve workflow safeguards, error handling, migration behaviour, and UX. (Completed)
-8. **Phase 8 — Testing:** Complete unit, integration, fixture, snapshot, and macOS/Windows CI verification. (In progress)
-9. **Phase 5 — Core backend/CLI:** Implement workflow engine, discovery, approval gates, persistence, and safe repository assessment.
-10. **Phase 6 — Adapters:** Implement Codex, Claude Code, and generic output generators.
-11. **Phase 7 — Optimisation:** Improve templates, error handling, migration behaviour, and UX.
-12. **Phase 8 — Testing:** Complete unit, integration, fixture, snapshot, and macOS/Windows CI verification.
-13. **Phase 9 — Production:** Publish documentation, governance files, release workflow, and v1.0.
+5. **Phase 6 — Adapters:** Implement Codex, Claude Code, and generic output generators. (Completed)
+6. **Phase 7 — Optimisation:** Improve workflow safeguards, error handling, migration behaviour, and UX. (Completed)
+7. **Phase 8 — Testing:** Complete unit, integration, fixture, snapshot, and macOS/Windows CI verification. (Completed)
+8. **Phase 9 — Production:** Publish documentation, governance files, release workflow, and v1.0. (Completed)
 
 ## Decisions ledger
 
